@@ -55,7 +55,8 @@ function isApplyAllowed(rel) {
 }
 
 function digestPackage(packageDir) {
-  const files = walk(packageDir)
+  const sourceMend = path.join(packageDir, ".mendcode")
+  const files = (existsSync(sourceMend) ? walk(sourceMend) : walk(packageDir))
     .map((file) => ({ file, rel: posix(path.relative(packageDir, file)) }))
     .filter((item) => isApplyAllowed(item.rel))
   const hash = createHash("sha256")
