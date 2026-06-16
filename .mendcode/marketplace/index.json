@@ -1,0 +1,81 @@
+{
+  "version": 0,
+  "marketplace": {
+    "name": "MendCode Official Packages",
+    "source": "https://github.com/MendCode/mendcode-packages"
+  },
+  "packs": [
+    {
+      "id": "mendcode-starter",
+      "version": "1.0.0",
+      "title": "MendCode Starter",
+      "description": "Safe starter command and skill for working with MendCode packages.",
+      "tags": ["starter", "onboarding", "safety"],
+      "channel": "official",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "64ec63314c55e5824f02a7189aefaf3b29fea1d833a111b1b2594f24fba2014d"
+      },
+      "compatibility": {
+        "mendcode": ">=0.1.14 <1.0.0",
+        "runtimePack": "^0"
+      },
+      "source": {
+        "type": "github",
+        "url": "packages/mendcode-starter"
+      },
+      "runtime": {
+        "commands": 1,
+        "skills": 1
+      }
+    },
+    {
+      "id": "mendcode-review",
+      "version": "1.0.0",
+      "title": "MendCode Review",
+      "description": "Evidence-backed code review workflow for MendCode projects.",
+      "tags": ["review", "quality", "safety"],
+      "channel": "official",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "92ada46d162f8b7bbc616a8f61bd678a28a9e8fead22960e1dee5a1162544a6d"
+      },
+      "compatibility": {
+        "mendcode": ">=0.1.14 <1.0.0",
+        "runtimePack": "^0"
+      },
+      "source": {
+        "type": "github",
+        "url": "packages/mendcode-review"
+      },
+      "runtime": {
+        "commands": 1,
+        "modes": 1,
+        "skills": 1
+      }
+    },
+    {
+      "id": "mendcode-tui-compact",
+      "version": "1.0.0",
+      "title": "MendCode TUI Compact",
+      "description": "Compact MendCode TUI profile for dense terminal workflows.",
+      "tags": ["tui", "theme", "compact"],
+      "channel": "official",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "64515ceb1221a0f476ca25789297d140ba719d53829131a4b90cf8eecf9ea3c8"
+      },
+      "compatibility": {
+        "mendcode": ">=0.1.14 <1.0.0",
+        "runtimePack": "^0"
+      },
+      "source": {
+        "type": "github",
+        "url": "packages/mendcode-tui-compact"
+      },
+      "runtime": {
+        "extensions": 1
+      }
+    }
+  ]
+}

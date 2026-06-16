@@ -1,0 +1,25 @@
+{
+  "version": 0,
+  "id": "mendcode-tui-compact",
+  "packageVersion": "1.0.0",
+  "title": "MendCode TUI Compact",
+  "description": "Compact MendCode TUI profile for dense terminal workflows.",
+  "kind": "theme",
+  "channel": "official",
+  "compatibility": {
+    "mendcode": ">=0.1.14 <1.0.0",
+    "runtimePack": "^0"
+  },
+  "artifacts": {
+    "tuiProfile": ".mendcode/tui/profile.json"
+  },
+  "distribution": {
+    "source": {
+      "type": "github",
+      "url": "packages/mendcode-tui-compact"
+    },
+    "trust": {
+      "signatureRequired": false
+    }
+  }
+}

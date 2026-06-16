@@ -1,0 +1,26 @@
+{
+  "version": 0,
+  "id": "mendcode-starter",
+  "packageVersion": "1.0.0",
+  "title": "MendCode Starter",
+  "description": "Safe starter command and skill for working with MendCode packages.",
+  "kind": "starter",
+  "channel": "official",
+  "compatibility": {
+    "mendcode": ">=0.1.14 <1.0.0",
+    "runtimePack": "^0"
+  },
+  "artifacts": {
+    "commands": [".mendcode/commands/starter.md"],
+    "skills": [".mendcode/skills/mendcode-starter/SKILL.md"]
+  },
+  "distribution": {
+    "source": {
+      "type": "github",
+      "url": "packages/mendcode-starter"
+    },
+    "trust": {
+      "signatureRequired": false
+    }
+  }
+}

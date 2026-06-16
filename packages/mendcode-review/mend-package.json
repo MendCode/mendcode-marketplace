@@ -1,0 +1,27 @@
+{
+  "version": 0,
+  "id": "mendcode-review",
+  "packageVersion": "1.0.0",
+  "title": "MendCode Review",
+  "description": "Evidence-backed code review workflow for MendCode projects.",
+  "kind": "bundle",
+  "channel": "official",
+  "compatibility": {
+    "mendcode": ">=0.1.14 <1.0.0",
+    "runtimePack": "^0"
+  },
+  "artifacts": {
+    "commands": [".mendcode/commands/review.md"],
+    "modes": [".mendcode/modes/review.md"],
+    "skills": [".mendcode/skills/mendcode-review/SKILL.md"]
+  },
+  "distribution": {
+    "source": {
+      "type": "github",
+      "url": "packages/mendcode-review"
+    },
+    "trust": {
+      "signatureRequired": false
+    }
+  }
+}
