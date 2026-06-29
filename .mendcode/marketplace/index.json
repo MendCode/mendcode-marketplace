@@ -1,8 +1,8 @@
 {
   "version": 0,
   "marketplace": {
-    "name": "MendCode Official Packages",
-    "source": "https://github.com/MendCode/mendcode-packages"
+    "name": "MendCode Official Marketplace",
+    "source": "https://github.com/MendCode/mendcode-marketplace"
   },
   "packs": [
     {
@@ -74,6 +74,36 @@
         "url": "packages/mendcode-tui-compact"
       },
       "runtime": {
+        "extensions": 1
+      }
+    },
+    {
+      "id": "mendcode-marketplace-lab",
+      "version": "1.0.0",
+      "title": "MendCode Marketplace Lab",
+      "description": "Example package with a shell-backed widget, custom tool, page artifact, prompt mode, skill, and compact TUI profile.",
+      "tags": ["marketplace", "widgets", "tools", "pages", "example"],
+      "channel": "official",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "3978003a5e38454b9669b18734b5b64b5eb330bc9993df316298f0ad0f68524a"
+      },
+      "compatibility": {
+        "mendcode": ">=0.1.14 <1.0.0",
+        "runtimePack": "^0"
+      },
+      "source": {
+        "type": "github",
+        "url": "packages/mendcode-marketplace-lab"
+      },
+      "runtime": {
+        "commands": 1,
+        "modes": 1,
+        "skills": 1,
+        "plugins": 1,
+        "tools": 1,
+        "pages": 1,
+        "prompts": 1,
         "extensions": 1
       }
     }
