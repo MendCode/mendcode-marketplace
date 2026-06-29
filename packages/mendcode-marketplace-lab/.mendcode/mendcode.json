@@ -1,0 +1,6 @@
+{
+  "plugin": ["./plugins/marketplace-lab.ts"],
+  "plugin_enabled": {
+    "mendcode.marketplace-lab": true
+  }
+}

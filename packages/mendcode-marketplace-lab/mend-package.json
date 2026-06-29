@@ -1,0 +1,33 @@
+{
+  "version": 0,
+  "id": "mendcode-marketplace-lab",
+  "packageVersion": "1.0.0",
+  "title": "MendCode Marketplace Lab",
+  "description": "Example marketplace package with a shell-backed widget, custom tool, page artifact, prompt mode, skill, and TUI profile.",
+  "kind": "example",
+  "channel": "official",
+  "compatibility": {
+    "mendcode": ">=0.1.14 <1.0.0",
+    "runtimePack": "^0"
+  },
+  "artifacts": {
+    "commands": [".mendcode/commands/marketplace-lab.md"],
+    "modes": [".mendcode/modes/marketplace-lab.md"],
+    "skills": [".mendcode/skills/marketplace-lab/SKILL.md"],
+    "plugins": [".mendcode/plugins/marketplace-lab.ts"],
+    "tools": [".mendcode/tools/marketplace_lab.ts"],
+    "pages": [".mendcode/pages/marketplace-lab.ts"],
+    "prompts": [".mendcode/prompts/marketplace-lab-full.md"],
+    "extensions": [".mendcode/scripts/lab-status.sh"],
+    "tuiProfile": ".mendcode/tui/profile.json"
+  },
+  "distribution": {
+    "source": {
+      "type": "github",
+      "url": "packages/mendcode-marketplace-lab"
+    },
+    "trust": {
+      "signatureRequired": false
+    }
+  }
+}
